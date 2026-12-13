@@ -21,6 +21,7 @@ license {
 cc_library_headers {
     name: "libhardware_legacy_headers",
     vendor_available: true,
+    recovery_available: true,
     export_include_dirs: ["include"],
 
     header_libs: ["libcutils_headers"],
@@ -88,6 +89,7 @@ cc_library_shared {
     name: "libhardware_legacy",
     defaults: ["libpower_defaults"],
     vendor_available: true,
+    recovery_available: true,
 
     shared_libs: [
         "android.system.suspend-V1-ndk",
